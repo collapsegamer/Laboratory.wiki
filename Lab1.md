@@ -82,7 +82,7 @@ builddep
 
 ### Полезные ссылки:
 
-**https://fedoraproject.org/wiki/Building_a_custom_kernel/ru**
+**https://fedoraproject.org/wiki/Building_a_custom_kernel/ru** (Более подробная описана здесь)
 
 **https://www.ibm.com/developerworks/ru/library/l-linux_kernel_77/index.html**
 
