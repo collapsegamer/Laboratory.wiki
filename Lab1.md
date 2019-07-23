@@ -90,6 +90,8 @@ builddep
 
 **https://www.redhat.com/archives/fedora-list/2009-July/msg02308.html**
 
+**https://www.youtube.com/watch?v=tFiY_MYnaoc**
+
 * **Documentation** — документация (в текстовом формате разметки asciidoc)
 * **include** — заголовочные файлы для разработчиков модулей ядра
 * **kernel** — непосредственно ядро
